@@ -1,20 +1,28 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# 🌐 ScaleLogic
 
-# Run and deploy your AI Studio app
+ScaleLogic is a modern, responsive **portfolio website** designed to showcase professional skills, services, and projects with a clean UI and smooth user experience.  
+The project focuses on visual consistency, performance, and a polished layout suitable for personal branding and professional presentation.
 
-This contains everything you need to run your app locally.
+---
 
-View your app in AI Studio: https://ai.studio/apps/temp/1
+## 🔗 Live Demo
 
-## Run Locally
+<p align="center">
+  <a href="https://laimsoft.github.io/ScaleLogic/" target="_blank">
+    <img 
+      src="https://img.shields.io/badge/🚀%20View%20Live%20Project-ScaleLogic-blue?style=for-the-badge&logo=github"
+      alt="View ScaleLogic Live"
+    />
+  </a>
+</p>
 
-**Prerequisites:**  Node.js
+---
 
+## ✨ Features
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- 🎯 Clean and professional portfolio design
+- 📐 Consistent section layout with unified width
+- 🧩 Equal-sized service cards for visual balance
+- ⚡ Smooth interactions and animations
+- 📱 Fully responsive across all devices
+- 🌐 Deployed using **GitHub Pages**
